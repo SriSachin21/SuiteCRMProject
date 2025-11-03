@@ -1,0 +1,176 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>8/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Nov 03 15:28:59 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>143 seconds (143488 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.suitecrm.crm.systemtest.LeadToOpportuntiyTest.leadToOpportunity()'><b>leadToOpportunity</b><br>Test class: com.suitecrm.crm.systemtest.LeadToOpportuntiyTest<br/>
+<a href="#Output-1128414528" onClick='toggleBox("Output-1128414528", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1128414528" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1128414528">
+Lead To Opportunity Linked<br/>
+</div>
+</td>
+<td></td>
+<td>14</td>
+<td>com.suitecrm.crm.systemtest.LeadToOpportuntiyTest@544fa968</td></tr>
+<tr>
+<td title='com.suitecrm.crm.smoketest.CreateLeadTest.createLead()'><b>createLead</b><br>Test class: com.suitecrm.crm.smoketest.CreateLeadTest<br/>
+<a href="#Output-1142931081" onClick='toggleBox("Output-1142931081", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1142931081" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1142931081">
+Lead Got Create<br/>
+</div>
+</td>
+<td></td>
+<td>4</td>
+<td>com.suitecrm.crm.smoketest.CreateLeadTest@8297b3a</td></tr>
+<tr>
+<td title='com.suitecrm.crm.smoketest.CreateAccountTest.createAccount()'><b>createAccount</b><br>Test class: com.suitecrm.crm.smoketest.CreateAccountTest<br/>
+<a href="#Output-882053845" onClick='toggleBox("Output-882053845", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-882053845" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-882053845">
+Account Got Created<br/>
+</div>
+</td>
+<td></td>
+<td>3</td>
+<td>com.suitecrm.crm.smoketest.CreateAccountTest@3bd82cf5</td></tr>
+<tr>
+<td title='com.suitecrm.crm.integrationtest.OpportunityTOAccountTest.twoAccountLink()'><b>twoAccountLink</b><br>Test class: com.suitecrm.crm.integrationtest.OpportunityTOAccountTest<br/>
+<a href="#Output-291359466" onClick='toggleBox("Output-291359466", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-291359466" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-291359466">
+In Opportunity Account Got Linked<br/>
+</div>
+</td>
+<td></td>
+<td>6</td>
+<td>com.suitecrm.crm.integrationtest.OpportunityTOAccountTest@b2c9a9c</td></tr>
+<tr>
+<td title='com.suitecrm.crm.integrationtest.AccountToLinkContactTest.linkContact()'><b>linkContact</b><br>Test class: com.suitecrm.crm.integrationtest.AccountToLinkContactTest<br/>
+<a href="#Output-333085360" onClick='toggleBox("Output-333085360", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-333085360" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-333085360">
+Contact is Created<br/>
+</div>
+</td>
+<td></td>
+<td>6</td>
+<td>com.suitecrm.crm.integrationtest.AccountToLinkContactTest@710f4dc7</td></tr>
+<tr>
+<td title='com.suitecrm.crm.systemtest.LeadToInvoiceTest.leadUptoInvoice()'><b>leadUptoInvoice</b><br>Test class: com.suitecrm.crm.systemtest.LeadToInvoiceTest<br/>
+<a href="#Output-1078783335" onClick='toggleBox("Output-1078783335", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1078783335" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1078783335">
+Lead Converted to Invoice<br/>
+</div>
+</td>
+<td></td>
+<td>19</td>
+<td>com.suitecrm.crm.systemtest.LeadToInvoiceTest@4c178a76</td></tr>
+<tr>
+<td title='com.suitecrm.crm.integrationtest.ConvertLeadToOppertunityTest.leadConvertion()'><b>leadConvertion</b><br>Test class: com.suitecrm.crm.integrationtest.ConvertLeadToOppertunityTest<br/>
+<a href="#Output-1892928959" onClick='toggleBox("Output-1892928959", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1892928959" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1892928959">
+Opportunity got Created<br/>
+</div>
+</td>
+<td></td>
+<td>6</td>
+<td>com.suitecrm.crm.integrationtest.ConvertLeadToOppertunityTest@fa4c865</td></tr>
+<tr>
+<td title='com.suitecrm.crm.systemtest.AccountToInvoiceTest.account()'><b>account</b><br>Test class: com.suitecrm.crm.systemtest.AccountToInvoiceTest<br/>
+<a href="#Output-708004780" onClick='toggleBox("Output-708004780", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-708004780" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-708004780">
+Account to Invoice Linked<br/>
+</div>
+</td>
+<td></td>
+<td>14</td>
+<td>com.suitecrm.crm.systemtest.AccountToInvoiceTest@7817fd62</td></tr>
+</table><p>
+</body>
+</html>

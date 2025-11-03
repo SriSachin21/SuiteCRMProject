@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Suite">
+<listeners> 
+<listener class-name="com.suitecrm.crm.generic.listener.ListenerImplementation"></listener>
+</listeners> 
+  <test thread-count="5" parallel="tests" name="Test1">
+  <parameter name="browser" value="edge"></parameter>
+    <classes>
+      <class name="com.suitecrm.crm.integrationtest.AccountToLinkContactTest"/>
+      <class name="com.suitecrm.crm.systemtest.AccountToInvoiceTest"/>
+      <class name="com.suitecrm.crm.integrationtest.OpportunityTOAccountTest"/>
+      <class name="com.suitecrm.crm.systemtest.LeadToInvoiceTest"/>
+      <class name="com.suitecrm.crm.integrationtest.ConvertLeadToOppertunityTest"/>
+      <class name="com.suitecrm.crm.smoketest.EditLeadTest"/>
+      <class name="com.suitecrm.crm.smoketest.CreateAccountTest"/>
+      <class name="com.suitecrm.crm.smoketest.CreateLeadTest"/>
+      <class name="com.suitecrm.crm.systemtest.LeadToOpportuntiyTest"/>
+    </classes>
+  </test> <!-- Test -->
+  <test thread-count="5" parallel="tests" name="Test2">
+  <parameter name="browser" value="chrome"></parameter>
+    <classes>
+      <class name="com.suitecrm.crm.integrationtest.AccountToLinkContactTest"/>
+      <class name="com.suitecrm.crm.systemtest.AccountToInvoiceTest"/>
+      <class name="com.suitecrm.crm.integrationtest.OpportunityTOAccountTest"/>
+      <class name="com.suitecrm.crm.systemtest.LeadToInvoiceTest"/>
+      <class name="com.suitecrm.crm.integrationtest.ConvertLeadToOppertunityTest"/>
+      <class name="com.suitecrm.crm.smoketest.EditLeadTest"/>
+      <class name="com.suitecrm.crm.smoketest.CreateAccountTest"/>
+      <class name="com.suitecrm.crm.smoketest.CreateLeadTest"/>
+      <class name="com.suitecrm.crm.systemtest.LeadToOpportuntiyTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
