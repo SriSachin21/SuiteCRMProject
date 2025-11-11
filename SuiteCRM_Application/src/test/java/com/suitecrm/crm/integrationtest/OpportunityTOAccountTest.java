@@ -3,7 +3,7 @@ package com.suitecrm.crm.integrationtest;
 import java.io.IOException;
 
 import org.apache.poi.EncryptedDocumentException;
-import org.junit.Assert;
+import org.testng.Assert;
 import org.testng.Reporter;
 import org.testng.annotations.Test;
 

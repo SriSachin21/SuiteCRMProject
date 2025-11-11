@@ -3,15 +3,15 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.suitecrm.crm.systemtest.LeadToInvoiceTest">
+      <class name="com.suitecrm.crm.integrationtest.ConvertLeadToOppertunityTest">
         <methods>
           <include name="configAC"/>
           <include name="ConfigBM"/>
           <include name="ConfigBC"/>
-          <include name="leadUptoInvoice"/>
           <include name="configAM"/>
+          <include name="leadConvertion"/>
         </methods>
-      </class> <!-- com.suitecrm.crm.systemtest.LeadToInvoiceTest -->
+      </class> <!-- com.suitecrm.crm.integrationtest.ConvertLeadToOppertunityTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

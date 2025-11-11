@@ -1,6 +1,6 @@
 package com.suitecrm.crm.smoketest;
 
-import org.junit.Assert;
+import org.testng.Assert;
 import org.openqa.selenium.By;
 import org.testng.Reporter;
 import org.testng.annotations.Test;

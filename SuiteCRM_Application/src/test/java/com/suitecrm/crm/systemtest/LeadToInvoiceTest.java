@@ -1,6 +1,6 @@
 package com.suitecrm.crm.systemtest;
 
-import org.junit.Assert;
+import org.testng.Assert;
 import org.testng.Reporter;
 import org.testng.annotations.Test;
 
